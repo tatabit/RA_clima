@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles/productos.css">
+    <link rel="icon" href="../img/iconapp.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <title>Productos</title>
+</head>
+<body>
+    <header class="header">
+        <a href="/inicio"><button>Inicio</button></a>
+        <a href="/busqueda"><button>Búsqueda</button></a>
+        <a href="#"><button>Productos</button></a>
+        <a href="/acerca"><button>Acerca de</button></a>
+    </header>
+    
+    <main class="main">
+        <h1>Nuestros productos</h1>
+        <div class="contenedor">
+            <div class="tarjeta">
+                <img src="../img/bloqueador.jpg" alt="bloqueador" width="300px" height="300px">
+                <h3>Bloqueador Solar Nivea Sun 50FPS</h3>
+                <p>11 USD</p>
+                <button onClick="Comprar('Bloqueador', 'BLOQ-001', '11.00')" type="submit">Pagar</button>
+            </div>
+
+            <div class="tarjeta">
+                <img src="../img/gorra.jpg" alt="gorra" width="400px" height="300px">
+                <h3>Gorra azul</h3>
+                <p>28 USD</p>
+                <button onClick="Comprar('Gorra', 'GORRA-002', '28.00')" type="submit">Pagar</button>
+            </div>
+
+            <div class="tarjeta">
+                <img src="../img/lentes.jpg" alt="lentes" width="300px" height="300px">
+                <h3>Lentes de sol</h3>
+                <p>17 USD</p>
+                <button onClick="Comprar('Lentes', 'LENTES-003', '17.00')" type="submit">Pagar</button>
+            </div>
+        </div>
+    </main>
+    <script src="../js/productos.js"></script>
+</body>
+</html>

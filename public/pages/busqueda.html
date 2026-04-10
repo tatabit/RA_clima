@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles/busqueda.css">
+    <link rel="icon" href="../img/iconapp.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <title>Búsqueda</title>
+</head>
+<body>
+    <header class="header">
+        <a href="/inicio"><button>Inicio</button></a>
+        <a href="#"><button>Búsqueda</button></a>
+        <a href="/productos"><button>Productos</button></a>
+        <a href="/acerca"><button>Acerca de</button></a>
+    </header>
+    
+    <main class="main">
+        <h1>Busca lugares cercanos para ir hoy!</h1>
+        <div id="mapa">Cargando...</div>
+    </main>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDLJ6RupXgsgzh0EyGJew9aaUxWBC9R018&libraries=places"></script>
+    <script src="../js/busqueda.js"></script>
+
+</body>
+</html>

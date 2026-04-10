@@ -1,0 +1,84 @@
+@import url(https://fonts.googleapis.com/css?family=Rubik:300,regular,500,600,700,800,900,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: "Rubik";
+}
+
+html{
+    height: 100%;
+}
+
+body{
+    min-height: 100%;
+    background-image: url('../img/clear.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.header{
+    background-color: rgba(0, 0, 0, 0.811);
+    color:azure;
+    padding:10px;
+    display:flex;
+    justify-content: end;
+    gap:15px;
+}
+
+.header button{
+    padding:10px;
+    border-style: none;
+    border-radius: 20px;
+    background-color: rgba(0, 0, 0, 0.052);
+    color:azure;
+    font-size: 20px;
+}
+
+.header button:hover{
+    background-color: rgb(37, 37, 37);
+    cursor: pointer;
+}
+
+.main{
+    height: 650px;
+    background-color: rgba(0, 0, 0, 0.318);
+    color:white;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:20px;
+}
+
+.contenedor{
+    display:flex;
+    
+}
+
+.tarjeta{
+    background-color: rgba(240, 255, 255, 0.158);
+    padding:20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.tarjeta button{
+    background-color: azure;
+    padding:10px;
+    padding-left: 30px;
+    padding-right: 30px;
+    font-size: 17px;
+    border-radius: 15px;
+    border-style:none;
+}
+
+.tarjeta button:hover{
+    background-color: rgba(240, 248, 255, 0.552);
+    cursor: pointer;
+}
+
+
+
