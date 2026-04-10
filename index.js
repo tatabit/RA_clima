@@ -7,6 +7,7 @@ const bodyParser = require('body-parser'); //Procesador de datos HTTP
 const paypal = require('paypal-rest-sdk'); //SDK de PayPal para manejar los pagos
 require('dotenv').config();
 const app = express();
+const PORT = process.env.PORT || 3000;
 
 //Configurar PayPal con las credenciales de la cuenta
 paypal.configure({
@@ -211,4 +212,4 @@ app.get('/cancel', (req, res) => {
 });
 
 
-app.listen(3000, () => console.log('Servidor en el puerto 3000'));
+app.listen(PORT, () => console.log(`Servidor corriendo en el puerto ${PORT}`));
