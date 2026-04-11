@@ -146,8 +146,8 @@ app.post('/pay', (req, res) => {
         payment_method: 'paypal'
     },
     redirect_urls: {
-      return_url: `http://localhost:3000/success?total=${price}`, //IP del servidor:3000
-      cancel_url: 'http://localhost:3000/cancel' //IP del servidor:3000
+      return_url: `https://ra-clima.onrender.com/success?total=${price}`, //IP del servidor:3000
+      cancel_url: 'https://ra-clima.onrender.com/cancel' //IP del servidor:3000
     },
     transactions: [{
         item_list: {
